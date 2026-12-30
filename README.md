@@ -14,7 +14,10 @@ Every episode of *Rishta SILVER* puts one AI tool on trial and writes its prescr
 |---|------|------|
 | 002 | Gamma | Turn comments into a product |
 | 003 | ElevenLabs | Your backup voice |
-
+| 004 | [VEED](https//www.instagram.com/p/DhjWM1YDsTA/) | ترجمة نصية عربية تلقائية للفيديو بلهجات متعددة، مع مراجعة النص قبل النشر |
+| 005 | [Napkin AI](https://www.instagram.com/p/DhjXsFxjov4/) | تحويل النص إلى مخطط بصري قابل للتعديل، مع تجربة العربية على نص قصير أولاً |
+| 006 | [Perplexity](https://www.instagram.com/p/DhjX352DuGZ/) | إجابة مباشرة مدعومة بمصادر مرقمة يمكن التحقق منها |
 ## Watch the series
 - Instagram: https://www.instagram.com/silver.966
 - YouTube: https://www.youtube.com/@silver966tech
+
